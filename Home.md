@@ -26,7 +26,7 @@ Make [a link][arbitrary_id] then on it's own line anywhere else in the file:
 [arbitrary_id]:http://macdown.uranusjr.com "Title"
 
 #Images
-![Alt Image Text](/Users/sunny/Desktop/github.wiki/QQ20171116-144540.png)
+![Alt Image Text](https://raw.githubusercontent.com/starLover/github/master/Resource/QQ20171116-144540.png)
 
 
 
